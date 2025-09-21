@@ -1,0 +1,10 @@
+<section id="tasks">
+  <header>
+    <h2>{{ userName() }} Tasks</h2>
+    <menu>
+      <a routerLink="tasks/new">Add Task</a>
+       <!-- this is relative link to the current route as it is placed as children of user-tasks route so it takes up the user-tasks path and add /tasks/new to it -->
+    </menu>
+  </header>
+  <router-outlet />
+</section>

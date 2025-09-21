@@ -1,0 +1,14 @@
+<p>
+  <a routerLink="./" [queryParams]="{ sort: sort() === 'old' ? 'new' : 'old' }">
+    <!-- ./ tell angular to stay on the current route and add the query parameter sort with value new to the current url anything after '?' is queryparam-->
+    Sort ↓↑ - {{ sort() === 'old' ? '🆕 New-Tasks' : '📜 Old-Tasks'  }}</a>
+</p>
+<ul>
+  @for (task of userTasks(); track task.id) {
+    <li>
+      <app-task [task]="task" />
+    </li>
+  } @empty {
+    <p>There are no tasks yet. Start adding some!</p>
+  }
+</ul>

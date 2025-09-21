@@ -1,0 +1,8 @@
+<div>
+  <!-- tasks is added to navigate to the tasks path of that user -->
+  <a [routerLink]="['/users', user().id, 'tasks']" routerLinkActive="selected"> 
+    <!-- the user() is of interface User which has id property -->
+    <img [src]="imagePath()" [alt]="user().name" />
+    <span>{{ user().name }}</span>
+  </a>
+</div>
