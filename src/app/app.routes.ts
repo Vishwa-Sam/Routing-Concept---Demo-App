@@ -26,12 +26,13 @@ export const routes: Routes = [
         children: userRoutes, // child routes for user tasks and new task routes which is transffered from users.routes.ts file
         canMatch: [dummyCanMatch], // we can use route guards here to protect the route from unauthorized access
         resolve: {
-            userName: resolveUserName // we can use resolvers to fetch dynamic data 
+            userName: resolveUserName // we can use resolvers to fetch dynamic data and the user name is the input binding in that component
         },
         title: resolveTitle, // dynamic title using resolver
     },
     {
         path: '**', // wildcard route to catch all invalid routes and redirect to not found page
         component: NotFoundComponent,
+
     }
 ]
